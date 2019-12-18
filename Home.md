@@ -10,10 +10,12 @@ Welcome to the computer-boooooook wiki!
   《函数式编程思维》<br>
 ## linux
   《Linux shell 命令行及脚本编程实例详解 刘艳涛》<br>
-  《》<br>
+  《Linux内核设计与实现(第三版中文高清带目录)》<br>
+  《Linux内核设计与实现(第三版中文高清带目录)》<br>
 ## mysql
   《MySQL必知必会》<br>
   《MySQL技术内幕 (第4版)》<br>
+  《鸟哥的Linux私房菜》<br>
 ## nginx
   《精通Nginx(第2版)》<br>
 ## 工程工具与软件
@@ -25,5 +27,6 @@ Welcome to the computer-boooooook wiki!
 ## 网络
   《图解HTTP 彩色版》<br>
   《图解TCPIP-第5版》<br>
+  《网络是怎样连接的_户根勤》<br>
 ## 软技能
   《软件开发常用词汇》<br>
