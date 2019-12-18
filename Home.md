@@ -1,0 +1,29 @@
+Welcome to the computer-boooooook wiki!
+## java
+  《Java事务设计策略》<br>
+  《Java加密与解密的艺术》<br>
+  《Java实时编程》<br>
+  《Java极限编程》<br>
+  《java程序性能优化》<br>
+  《Netty权威指南 第2版 带书签目录 完整版》<br>
+  《你必须知道的261个Java语言问题》<br>
+  《函数式编程思维》<br>
+## linux
+  《Linux shell 命令行及脚本编程实例详解 刘艳涛》<br>
+  《》<br>
+## mysql
+  《MySQL必知必会》<br>
+  《MySQL技术内幕 (第4版)》<br>
+## nginx
+  《精通Nginx(第2版)》<br>
+## 工程工具与软件
+### 消息队列
+  《Kafka入门与实践》<br>
+  《Kafka技术内幕：图文详解Kafka源码设计与实现》<br>
+  《Kafka权威指南》<br>
+## 算法
+## 网络
+  《图解HTTP 彩色版》<br>
+  《图解TCPIP-第5版》<br>
+## 软技能
+  《软件开发常用词汇》<br>
