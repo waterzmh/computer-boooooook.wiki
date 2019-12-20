@@ -8,6 +8,10 @@ book清单
   《Netty权威指南 第2版 带书签目录 完整版》<br>
   《你必须知道的261个Java语言问题》<br>
   《函数式编程思维》<br>
+  《阿里巴巴Java开发手册（纪念版）》<br>
+  《Effective Java中文版 第2版》 <br>
+  《深入剖析Tomcat（中文版）》<br>
+  《AW.Java.Concurrency.in.Practice》<br>
 ## linux
   《Linux shell 命令行及脚本编程实例详解 刘艳涛》<br>
   《Linux内核设计与实现(第三版中文高清带目录)》<br>
