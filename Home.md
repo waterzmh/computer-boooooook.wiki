@@ -12,6 +12,7 @@ book清单
   《Effective Java中文版 第2版》 <br>
   《深入剖析Tomcat（中文版）》<br>
   《AW.Java.Concurrency.in.Practice》<br>
+  《深入剖析Tomcat（中文版）》<br>
 ## linux
   《Linux shell 命令行及脚本编程实例详解 刘艳涛》<br>
   《Linux内核设计与实现(第三版中文高清带目录)》<br>
@@ -20,6 +21,7 @@ book清单
   《MySQL必知必会》<br>
   《MySQL技术内幕 (第4版)》<br>
   《鸟哥的Linux私房菜》<br>
+  《》<br>
 ## nginx
   《精通Nginx(第2版)》<br>
 ## 工程工具与软件
@@ -32,5 +34,8 @@ book清单
   《图解HTTP 彩色版》<br>
   《图解TCPIP-第5版》<br>
   《网络是怎样连接的_户根勤》<br>
+  《TCP-IP详解卷1：协议》<br>
+  《TCP-IP详解卷2：实现》<br>
+  《TCP-IP详解卷3：TCP事务协议》<br>
 ## 软技能
   《软件开发常用词汇》<br>
